@@ -47,11 +47,11 @@ const localBusinessJsonLd = {
     { "@type": "Place", name: "Chinchwad" },
   ],
   makesOffer: [
-    { "@type": "Offer", itemOffered: { "@type": "Product", name: "Custom Sofas" } },
-    { "@type": "Offer", itemOffered: { "@type": "Product", name: "Curtains" } },
-    { "@type": "Offer", itemOffered: { "@type": "Product", name: "Beds & Mattresses" } },
-    { "@type": "Offer", itemOffered: { "@type": "Product", name: "Wall & Bed Panels" } },
-    { "@type": "Offer", itemOffered: { "@type": "Product", name: "Cushions" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Sofas" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Curtains" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Beds & Mattresses" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wall & Bed Panels" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cushions" } },
   ],
 };
 
