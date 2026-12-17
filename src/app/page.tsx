@@ -15,7 +15,6 @@ import ImageReveal from "../components/motion/ImageReveal";
 import ScrollMoment from "../components/motion/ScrollMoment";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import Showcase3D from "../components/home/Showcase3D";
-import LocalBusinessJsonLd from "../components/seo/LocalBusinessJsonLd";
 
 const siteUrl = "https://mauliinterior-stores-web.vercel.app";
 
@@ -406,7 +405,6 @@ export default function Home() {
       <Reveal>
         <FinalCTA />
       </Reveal>
-      <LocalBusinessJsonLd />
     </main>
   );
 }
