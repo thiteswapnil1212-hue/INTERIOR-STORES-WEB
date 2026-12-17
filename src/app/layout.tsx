@@ -7,7 +7,7 @@ import WhatsAppFloat from "../components/layout/WhatsAppFloat";
 import BackToTop from "../components/layout/BackToTop";
 import MobileContactBar from "../components/layout/MobileContactBar";
 import SmoothScroll from "../components/motion/SmoothScroll";
-import { PRIMARY_TEL_HREF } from "../lib/contact";
+import LocalBusinessJsonLd from "../components/seo/LocalBusinessJsonLd";
 
 const siteUrl = "https://mauliinterior-stores-web.vercel.app";
 
@@ -126,81 +126,7 @@ const structuredData = {
       name: siteName,
       description,
       inLanguage: "en-IN",
-    },
-    {
-      "@type": "LocalBusiness",
-      "@id": `${siteUrl}/#business`,
-      name: siteName,
-      url: siteUrl,
-      description,
-      telephone: PRIMARY_TEL_HREF.replace("tel:", ""),
-      email: "thiteswapnil1212@gmail.com",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "Godown Chowk, Alankapuram Road",
-        addressLocality: "Bhosari",
-        addressRegion: "Pune",
-        addressCountry: "IN",
-      },
-      areaServed: [
-        {
-          "@type": "City",
-          name: "Pune",
-        },
-        {
-          "@type": "Place",
-          name: "Pimpri-Chinchwad",
-        },
-        {
-          "@type": "Place",
-          name: "Bhosari",
-        },
-        {
-          "@type": "Place",
-          name: "Moshi",
-        },
-      ],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: "Home Furnishing Services",
-        itemListElement: [
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Custom Sofas",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Custom Furniture",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Curtains",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Wall Panels",
-            },
-          },
-          {
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: "Custom Beds",
-            },
-          },
-        ],
-      },
+      publisher: { "@id": `${siteUrl}/#business` },
     },
   ],
 };
@@ -220,6 +146,7 @@ export default function RootLayout({
             __html: JSON.stringify(structuredData).replace(/</g, "\\u003c"),
           }}
         />
+        <LocalBusinessJsonLd />
 
         {/* Skip to main content — accessibility */}
         <a
