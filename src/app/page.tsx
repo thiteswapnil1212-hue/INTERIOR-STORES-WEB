@@ -128,7 +128,6 @@ export default function Home() {
           loop
           playsInline
           preload="auto"
-          fetchPriority="high"
           poster="/images/media-pack/hero-cinematic-poster.jpg"
           aria-label="Burgundy linen curtains with sunlight streaming through the fabric"
           className="absolute inset-0 h-full w-full object-cover"
