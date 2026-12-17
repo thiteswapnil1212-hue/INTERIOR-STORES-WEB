@@ -4,47 +4,26 @@ const localBusinessJsonLd = {
   "@id": "https://mauliinterior-stores-web.vercel.app/#business",
   name: "Mauli Interior",
   description:
-    "Mauli Interior creates custom sofas, curtains, beds, mattresses, cushions and wall panels for homes across Pune, PCMC, Bhosari and Moshi.",
+    "Mauli Interior is a family furnishing business in Moshi, Pune, with a workshop in Bhosari. It makes custom sofas, curtains, beds, mattresses, wall panels, bed panels and cushions, and offers home visits.",
   url: "https://mauliinterior-stores-web.vercel.app/",
   telephone: "+91 99212 60926",
-  email: "thiteswapnil1212@gmail.com",
-  priceRange: "₹₹",
+  contactPoint: [
+    { "@type": "ContactPoint", telephone: "+91 99212 60926", contactType: "sales" },
+    { "@type": "ContactPoint", telephone: "+91 82088 11046", contactType: "sales" },
+  ],
+  sameAs: ["https://www.instagram.com/mauli_interior._"],
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Godown Chowk, Alankapuram Road",
-    addressLocality: "Bhosari, Pune",
+    streetAddress: "Alankapuram Road, Godawn Chowk",
+    addressLocality: "Moshi, Pune",
     addressRegion: "Maharashtra",
-    postalCode: "411039",
     addressCountry: "IN",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 18.64761,
-    longitude: 73.85102,
-  },
-  openingHoursSpecification: {
-    "@type": "OpeningHoursSpecification",
-    dayOfWeek: [
-      "Monday",
-      "Tuesday",
-      "Wednesday",
-      "Thursday",
-      "Friday",
-      "Saturday",
-      "Sunday",
-    ],
-    opens: "08:00",
-    closes: "20:00",
   },
   areaServed: [
     { "@type": "City", name: "Pune" },
     { "@type": "City", name: "Pimpri-Chinchwad" },
     { "@type": "Place", name: "Bhosari" },
     { "@type": "Place", name: "Moshi" },
-    { "@type": "Place", name: "Wakad" },
-    { "@type": "Place", name: "Hinjawadi" },
-    { "@type": "Place", name: "Pimpri" },
-    { "@type": "Place", name: "Chinchwad" },
   ],
   makesOffer: [
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Custom Sofas" } },
@@ -52,6 +31,7 @@ const localBusinessJsonLd = {
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Beds & Mattresses" } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Wall & Bed Panels" } },
     { "@type": "Offer", itemOffered: { "@type": "Service", name: "Cushions" } },
+    { "@type": "Offer", itemOffered: { "@type": "Service", name: "Home Visits" } },
   ],
 };
 
